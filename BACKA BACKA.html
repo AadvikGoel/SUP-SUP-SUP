@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Section</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+/* Image Section */
+.Image Section {
+position: relative;
+text-align: center;
+color:cadetblue;
+}
+.image-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+    opacity: 0.8; /*Slight fade for overlay effect*/
+}
+/* Centered text on image*/
+.image-section .image.text {
+ position: absolute;
+ top:50%;
+ left::50%;
+ transform: translate(-50%, -50%);
+ font-size: 24px;
+ letter-spacing: 5px;
+ font-weight: bold;
+}
+/*Dark section below image*/ 
+.text-section {
+    background-color: brown;
+    color: azure;
+    padding: 20px;
+    text-align: center;
+}
+.text-section h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+.text-section p {
+    font-size: 12px;
+    margin-top: 5px;
+    color: blueviolet;
+}
+</style>
+</head>
+<body>
+<!--Image Section-->
+<div class="image-section">
+<img src="Peaceful-Desktop-Backgrounds.jpeg" alt="Background">
+<div class="image-text">IMAGE TWO TEXT</div>
+</div>
+<!--Dark Text Section-->
+<div class="text-section">
+<h2>Section Two</h2>
+<p>Web devlopment is the work involed in devloping a Web site for the internet (World Wide Web) or an intranet (a  private internet).</p>
+</div>
+</body>
+</html>
